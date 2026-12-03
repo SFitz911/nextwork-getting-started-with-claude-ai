@@ -1,0 +1,31 @@
+{
+ "title": "First chat: a short thank-you note (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "A loose first ask"
+  },
+  {
+   "say": "Can you write something nice for the people next door?"
+  },
+  {
+   "heading": "Saying exactly what I want"
+  },
+  {
+   "say": "Let's be specific. Two sentences only: thank the couple next door for feeding my cat while I was away last weekend, and keep it warm but not gushing."
+  },
+  {
+   "say": "Good. Make it a bit more relaxed and finish by offering to watch their place next time they travel."
+  },
+  {
+   "heading": "Saving and coming back to it"
+  },
+  {
+   "rename": "Cat-sitting thanks"
+  },
+  {
+   "reopen": true
+  }
+ ],
+ "note": "This stands in for the vendor's chat app. The prompts are my own words, written for a made-up person; none are copied from the guide."
+}
